@@ -1,0 +1,6 @@
+{
+  "name": "Cartilla Pedagógica de Discapacidad - Quibdó",
+  "description": "Plataforma didáctica e interactiva de derechos, tipos de discapacidad, accesibilidad y rutas de atención para personas con discapacidad, familias, cuidadores y servidores públicos en Quibdó.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
